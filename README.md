@@ -380,11 +380,16 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**PARMA:** Yitong Wang, Haoyang Tang, Jiayi Jiang, Mohit Gupta, Hongyi Wang.<br />
+"PARMA: PARallel Memory Arbitration Policies for SAM-Based Visual Object Tracking." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.38094)]
+[2026.11]
+
 :boom:**adapt–label–distill:** Zhengye Yang, Anthony Wang, Yuyang Li, Mehmet Kerem Turkcan, Beizhan Yan, Zoran Kostic.<br />
 "Adapt, Label, Distill: Foundation-Model Supervision for Efficient Object Detection." WACV Workshop (2026).
 [[paper](https://arxiv.org/abs/2611.31604)]
 [[code](https://github.com/zk2172-columbia/ProjectAdaptLabelDistill_ObjectDetection)]
-[2026.10]
+[2026.11]
 
 :boom:**HS-OVSeg:** Wei Huang, Chenying Liu, Xudong Kang, Xiao Xiang Zhu.<br />
 "HS-OVSeg: Multi-Granularity Open-Vocabulary Semantic Segmentation in Remote Sensing via Heterogeneous Supervision." ArXiv (2026).
