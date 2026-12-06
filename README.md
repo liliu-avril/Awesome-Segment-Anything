@@ -380,6 +380,46 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**SGMR:** Hu Fu, Junjie Huang, Fang Li, Zhixiang Duan, Teng Chen, Pengyi Li, Fangzhen Li, Wei Li, Bing Wang, Guang Chen, Yihua Tan, Zehan Zhang, Hangjun Ye.<br />
+"SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.35591)]
+[2026.12]
+
+:boom:Md Farhan Ishraq, Didhiti Nahid, Md Farhan Ishmam, Syed Rifat Raiyan.<br />
+"Grounding the Ungroundable: Answers, Masks, and Absences in Zero-Shot VQA." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.38665)]
+[[code](https://github.com/farhanishraq17/vistaqa-zero-shot-grounding)]
+[2026.12]
+ 
+:boom:**SD-Track:** Minseon Park, Changwoo Jeon, Jian Kim, Inhong Paek, Jaeyun Shin, Jong Chul Ye.<br />
+"SD-Track: Sparse-to-Dense Amodal Fusion for Question-Guided Tracking." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.40386)]
+[[code](https://github.com/BananaBats/2026-ECCV-Grounded-VQA)]
+[2026.12]
+
+:boom:**MySAM:** Tilemachos Aravanis, Bill Psomas, Giorgos Kordopatis-Zilos, Giorgos Tolias.<br />
+"MySAM: Inverting Any Object Identity into the Prompt Space of SAM3." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.01964)]
+[[code](http://vrg.fel.cvut.cz/MySAM/)]
+[2026.12]
+
+:boom:Yatharth Agarwal, Vijay Raghunathan.<br />
+"Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.02382)]
+[[code](https://github.com/yathAg/set-valued-3dvg)]
+[2026.12]
+ 
+:boom:**ArtField:** Lian Fu, Shuxiang Xie, Itsuki Hirako, Lun Miao, Takeshi Oishi.<br />
+"ArtField: Novel View Synthesis with Articulated Motion via Implicit Neural Representations." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.05011)]
+[2026.12]
+ 
+:boom:**Dr. SAM3:** Sangwoo Youn, Xiaoke Huang, Joonhyuk Seo, Fei Xia, Alvaro A. Cardenas, Yuyin Zhou.<br />
+"Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.06248)]
+[[code](https://ucsc-vlaa.github.io/Dr.SAM3)]
+[2026.12]
+
 :boom:**PhraseSAM:** Zining Zhu, Shukai Yang, Haoxuan Li, Yi Sun, Junbo Ba, Xiuwei Zhang.<br />
 "PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.36989)]
