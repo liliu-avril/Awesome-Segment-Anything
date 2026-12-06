@@ -380,6 +380,79 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**VIGIL:** Valay Bundele, Susmit Agrawal, Mehran Hosseinzadeh, Hendrik P. A. Lensch.<br />
+"Evidence-Driven Failure Diagnosis and Recovery for Video Object Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.38601)]
+[[code](https://valaybundele.github.io/VIGIL)]
+[2026.12]
+
+:boom:**IDSplat2:** Mahan Rafidashti, Maryam Fatemi, Lars Hammarstrand.<br />
+"Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.38675)]
+[[code](XXXXXXXXXXXXXXXXXXXXXX)]
+[2026.12]
+ 
+:boom:**AA-OCTSeg:** Yang Zhang, Rong Zhou, Qingyu Chen.<br />
+"AA-OCTSeg: An Anatomy-Aware Framework for Cross-Device Optical Coherence Tomography Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.40119)]
+[[code](https://github.com/Yale-BIDS-Chen-Lab/yzjaxon-DA-OCT-Challenge-MICCAI-2026)]
+[2026.12]
+
+:boom:** Boundary-SAM:** Kent Gauen, Sara Fridovich-Keil.<br />
+"Boundary Adaptation for Sparse Segmentation Refinement." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.00311)]
+[[code](https://github.com/gauenk/badapt)]
+[2026.12]
+
+:boom:**ShelfOOSVLM:** Jiuhong Xiao, Abhay Doke, Vinod Kulathumani.<br />
+"Structured Multi-Modal Prompting for Vision-Language Reasoning in Complex Retail Scenes: Out-of-Stock Prediction as a Case Study." WACV Workshop (2026).
+[[paper](https://arxiv.org/abs/2612.00863)]
+[2026.12]
+ 
+:boom:**Redraft:** Xinrun Li, Jianyun Xu, Xingliang Liu, Xianming Zeng, Su Wang, Varun Ojha, Yang Long.<br />
+"Redraft, Don't Resample: When Test-Time Compute Scales in Generative 3D Reconstruction." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.01457)]
+[[code](https://xr-lee.github.io/redraft-demo/)]
+[2026.12]
+ 
+:boom:**Mat-PMG:** Guanlin Shen, Jingwei Huang, Hao Pan, Bin Wang.<br />
+"Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.01532)]
+[[code](https://github.com/SerCharles/Mat-PMG)]
+[2026.12]
+
+:boom:**W2M:** Yejie Guo, Haobo Yuan, Haotao Wang, Chung-Chi Tsai, Lee Hsin-Ying, Ming-Hsuan Yang.<br />
+"Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.02971)]
+[[code](https://github.com/gyj155/W2M)]
+[2026.12]
+ 
+:boom:** PHALP++:** Václav Knapp, Neerja Thakkar, Jitendra Malik.<br />
+"Remembering Faces for Long-Range Human Tracking." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.04681)]
+[2026.12]
+
+:boom:**QD-Grasp 2:** Alessandro Tarsi, Mohamed Amine Marnissi, Mahdi Khoramshahi, Stephane Doncieux.<br />
+"Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.04702)]
+[[code](https://aletarsi.github.io/grasp_unknown_objects/)]
+[2026.12]
+
+:boom:**CoMT:** Bomin Wei, Junwei Yu, Yiming Qin, Konstantinos Kallidromitis, Jiaxin Ge, Trevor Darrell, XuDong Wang.<br />
+"Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.04778)]
+[2026.12]
+ 
+:boom:**Pixel2Primitives:** Jinhui Yin, Daozhu Dong, Yiqun Kou, Kehan HU, Baoxiang Du, Xu He, Danni Yang, Erfei Cui, Guanzhou Chen, Yuanqi Li, Yanwen Guo, Zhihang Zhong, Lei Yang, Hongjie Zhang, Qi Zhang.<br />
+"Pixel2Primitives: Geometry-Aware Reconstruction of Editable Scientific Figures." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.05044)]
+[2026.12]
+ 
+:boom:**IRRADIA:** Simone Raciti, Michele Martinazzo, Giovanni De Cillis, Alberto Ortolani, Cristina Sgattoni, Stefano Della Fera, Tiziano Maestri, Guido Masiello, Alberto Carrassi.<br />
+"IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.05495)]
+[2026.12]
+
 :boom:**ROTE:** Zhanshi Zhu, Shuonan Qiang, Kuanquan Wang, Shuo Li.<br />
 "ROTE: Routing-Timescale Framework for Balanced Expert Allocation in MoE-Based Continual Segmentation." MICCAI (2026).
 [[paper](https://github.com/PerceptionComputingLab/ROTE)]
