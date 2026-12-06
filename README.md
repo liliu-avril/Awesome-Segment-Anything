@@ -506,7 +506,7 @@ If you find our work useful in your research, please consider citing:
 [2026.12]
  
 :boom:Nicholas A. Welsh, Lennon J. Shikhman, Ryan T. White.<br />
-"Frozen "ReliableSAM-RS-Language Models for Low-SWaP Spacecraft Inspection." AIAA SciTech(2026).
+"Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection." AIAA SciTech(2026).
 [[paper](https://arxiv.org/abs/2612.02787)]
 [2026.12]
  
