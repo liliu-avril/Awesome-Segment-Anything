@@ -380,6 +380,11 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**PrST-SAM2:** Zhengyan Xu, Hong Song, Jinfu Li, Yichong Liu, Bowen Liu, Yucong Lin, Deqiang Xiao, Tianyu Fu, Jingfan Fan, Danni Ai, Xiang Li, Jian Yang.<br />
+"PrST-SAM2: Adapting SAM2 for small anatomical structure segmentation via privileged spatial-to-temporal guidance." Pattern Recognition (2026).
+[[paper](https://www.sciencedirect.com/science/article/pii/S0031320326023897)]
+[2026.12]
+
 :boom:**SGMR:** Hu Fu, Junjie Huang, Fang Li, Zhixiang Duan, Teng Chen, Pengyi Li, Fangzhen Li, Wei Li, Bing Wang, Guang Chen, Yihua Tan, Zehan Zhang, Hangjun Ye.<br />
 "SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.35591)]
