@@ -453,6 +453,17 @@ If you find our work useful in your research, please consider citing:
 [[code](https://github.com/Mentholatum/GMPP)]
 [2026.12]
 
+:boom:**HESTIA:** Jamiul Rashid, Mollah Md. Saif, Hiranmoy Roy Rudra, Debjati Bhowmik, Md. Rafid Khan, Shahriar Hossain, Md. Khalilur Rahman, Md. Golam Rabiul Alam.<br />
+"HESTIA: Temporally Consistent 3D Annotation of Dense Urban Traffic with Vision Language Verification." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.35146)]
+[2026.12]
+ 
+:boom:**RPP-SAM:** Donghang Lyu, Zichen Zhang, Oleh Dzyubachyk, Marius Staring.<br />
+"Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.37682)]
+[[code](XXXXXXXXXXXXXXXXXXXXXX)]
+[2026.12]
+
 - **PARMA:** Yitong Wang, Haoyang Tang, Jiayi Jiang, Mohit Gupta, Hongyi Wang.<br />
 "PARMA: PARallel Memory Arbitration Policies for SAM-Based Visual Object Tracking." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.38094)]
