@@ -543,6 +543,27 @@ If you find our work useful in your research, please consider citing:
 [[code](XXXXXXXXXXXXXXXXXXXXXX)]
 [2026.12]
 
+:boom:Javier Guinea-Pérez, Alessandro Ceressi, Anaida Fernández García, Pablo Perdomo Quinteiro, Fedrico Alvarez.<br />
+"Do Segmentation Encoders Learn Diagnostic Representations? A Skin-Lesion Classification Study." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.36242)]
+[2026.12]
+ 
+:boom:**SnapMat:** Shijun Li, Yixin Yang, Yiheng Lin, Siyu Jiao, Zixin Ma, Yao Zhao, Yunchao Wei.<br />
+"SnapMat: Native-Resolution Video Matting via Context-Guided Sparse Refinement." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.37667)]
+[[code](https://snapmat.github.io/)]
+[2026.12]
+
+:boom:**SGG:** Fu Rong, Fengyuan Liu, Meng Lan, Cong Yang, Qian Zhang, Lefei Zhang.<br />
+"SGG: Semantically Grounded Generation for Referring Video Object Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.40670)]
+[2026.12]
+
+:boom:**SAMVAS:** Eunjin Son, Sang Jun Lee.<br />
+"Adapting SAM2 for Video Amodal Segmentation with Self-Guided Temporal Propagation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.04970)]
+[2026.12]
+
 - **PARMA:** Yitong Wang, Haoyang Tang, Jiayi Jiang, Mohit Gupta, Hongyi Wang.<br />
 "PARMA: PARallel Memory Arbitration Policies for SAM-Based Visual Object Tracking." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.38094)]
