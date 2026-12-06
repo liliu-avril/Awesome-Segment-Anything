@@ -380,6 +380,12 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**PhraseSAM:** Zining Zhu, Shukai Yang, Haoxuan Li, Yi Sun, Junbo Ba, Xiuwei Zhang.<br />
+"PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2611.36989)]
+[[code](https://github.com/crosage/phrasesam)]
+[2026.12]
+
 :boom:**VIGIL:** Valay Bundele, Susmit Agrawal, Mehran Hosseinzadeh, Hendrik P. A. Lensch.<br />
 "Evidence-Driven Failure Diagnosis and Recovery for Video Object Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.38601)]
