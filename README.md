@@ -380,6 +380,11 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**SAMatch:** Xu, Jie and Yang, Qiushi and Fu, Junhu and Gao, Jiawei and Li, Wutong and Li, Zeju and Guo, Yi and Wang, Yuanyuan.<br />
+"SAMatch: Prompt-Centric Semi-supervised Medical Image Segmentation." TIP (2026).
+[[paper](https://ieeexplore.ieee.org/abstract/document/11822087)]
+[2026.12]
+
 :boom:**PrST-SAM2:** Zhengyan Xu, Hong Song, Jinfu Li, Yichong Liu, Bowen Liu, Yucong Lin, Deqiang Xiao, Tianyu Fu, Jingfan Fan, Danni Ai, Xiang Li, Jian Yang.<br />
 "PrST-SAM2: Adapting SAM2 for small anatomical structure segmentation via privileged spatial-to-temporal guidance." Pattern Recognition (2026).
 [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326023897)]
