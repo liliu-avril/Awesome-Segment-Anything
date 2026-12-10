@@ -380,163 +380,200 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
-:boom:**SAMatch:** Xu, Jie and Yang, Qiushi and Fu, Junhu and Gao, Jiawei and Li, Wutong and Li, Zeju and Guo, Yi and Wang, Yuanyuan.<br />
+:boom:**SAMTeacher:** Xinglin Han, Qing Zhang, Luyang Tian, Jiayun Wu.<br />
+"SAMTeacher: Student-Conditioned Online Pseudo-Label Regeneration for Weakly Supervised Camouflaged Object Detection." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.08905)]
+[2026.12]
+ 
+:boom:**NORTH:** Sunyul Kim, Sunwhi Kim.<br />
+"NORTH: a training-free Near-identical Object mask Recovery and Tracking Harness improves SAM3 precision on look-alike mice." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.09021)]
+[[code](https://huggingface.co/spaces/bellmake/SAM3-NORTH-video-segmentation-tracking)]
+[2026.12]
+
+:boom:**CBSC:** Jeonghun Baek, Eunchung Noh, Yusuke Matsui, Kiyoharu Aizawa.<br />
+"Character Box and Segment Combination: Simple and Effective Synthetic Data for Low-Resource Text Recognition." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.09103)]
+[2026.12]
+ 
+:boom:**TS-DiceCE:** Manisha Saha, Soupik Chowdhury, Kalpita Dutta.<br />
+"Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization." WACV Workshop (2027).
+[[paper](https://arxiv.org/abs/2612.09842)]
+[2026.12]
+
+:boom:**TunnelWeave:** Xiaoyang Xing, Zhihui Men, Sebastian Stichel, Zhuocheng Yu, Yuejian Chen, Kai Zhou, Asoke K. Nandi, Jinsong Zhou, Dao Gong.<br />
+"TunnelWeave: Semantic-Spatial Vision-Language Coupling for Prompt-Free Grounding and Reporting of Tunnel Defects." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.11248)]
+[2026.12]
+ 
+:boom:**MoSMaVL:** Yifan Luo, Takafumi Matsumaru, Vibekananda Dutta, Xin He.<br />
+"MoSMaVL: Moving Object Segmentation via Motion-Aware Vision-Language Localization." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.14860)]
+[2026.12]
+
+:boom:**EchoPed-Agent:** https://arxiv.org/abs/2612.14933.<br />
+"EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis." AAAI (2026).
+[[paper](https://arxiv.org/abs/2612.14933)]
+[[code](https://github.com/zhuqh19/EchoPed-Agent)]
+[2026.12]
+
+- **SAMatch:** Xu, Jie and Yang, Qiushi and Fu, Junhu and Gao, Jiawei and Li, Wutong and Li, Zeju and Guo, Yi and Wang, Yuanyuan.<br />
 "SAMatch: Prompt-Centric Semi-supervised Medical Image Segmentation." TIP (2026).
 [[paper](https://ieeexplore.ieee.org/abstract/document/11822087)]
 [2026.12]
 
-:boom:**PrST-SAM2:** Zhengyan Xu, Hong Song, Jinfu Li, Yichong Liu, Bowen Liu, Yucong Lin, Deqiang Xiao, Tianyu Fu, Jingfan Fan, Danni Ai, Xiang Li, Jian Yang.<br />
+- **PrST-SAM2:** Zhengyan Xu, Hong Song, Jinfu Li, Yichong Liu, Bowen Liu, Yucong Lin, Deqiang Xiao, Tianyu Fu, Jingfan Fan, Danni Ai, Xiang Li, Jian Yang.<br />
 "PrST-SAM2: Adapting SAM2 for small anatomical structure segmentation via privileged spatial-to-temporal guidance." Pattern Recognition (2026).
 [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326023897)]
 [2026.12]
 
-:boom:**SGMR:** Hu Fu, Junjie Huang, Fang Li, Zhixiang Duan, Teng Chen, Pengyi Li, Fangzhen Li, Wei Li, Bing Wang, Guang Chen, Yihua Tan, Zehan Zhang, Hangjun Ye.<br />
+- **SGMR:** Hu Fu, Junjie Huang, Fang Li, Zhixiang Duan, Teng Chen, Pengyi Li, Fangzhen Li, Wei Li, Bing Wang, Guang Chen, Yihua Tan, Zehan Zhang, Hangjun Ye.<br />
 "SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.35591)]
 [2026.12]
 
-:boom:Md Farhan Ishraq, Didhiti Nahid, Md Farhan Ishmam, Syed Rifat Raiyan.<br />
+- Md Farhan Ishraq, Didhiti Nahid, Md Farhan Ishmam, Syed Rifat Raiyan.<br />
 "Grounding the Ungroundable: Answers, Masks, and Absences in Zero-Shot VQA." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.38665)]
 [[code](https://github.com/farhanishraq17/vistaqa-zero-shot-grounding)]
 [2026.12]
  
-:boom:**SD-Track:** Minseon Park, Changwoo Jeon, Jian Kim, Inhong Paek, Jaeyun Shin, Jong Chul Ye.<br />
+- **SD-Track:** Minseon Park, Changwoo Jeon, Jian Kim, Inhong Paek, Jaeyun Shin, Jong Chul Ye.<br />
 "SD-Track: Sparse-to-Dense Amodal Fusion for Question-Guided Tracking." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.40386)]
 [[code](https://github.com/BananaBats/2026-ECCV-Grounded-VQA)]
 [2026.12]
 
-:boom:**MySAM:** Tilemachos Aravanis, Bill Psomas, Giorgos Kordopatis-Zilos, Giorgos Tolias.<br />
+- **MySAM:** Tilemachos Aravanis, Bill Psomas, Giorgos Kordopatis-Zilos, Giorgos Tolias.<br />
 "MySAM: Inverting Any Object Identity into the Prompt Space of SAM3." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.01964)]
 [[code](http://vrg.fel.cvut.cz/MySAM/)]
 [2026.12]
 
-:boom:Yatharth Agarwal, Vijay Raghunathan.<br />
+- Yatharth Agarwal, Vijay Raghunathan.<br />
 "Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.02382)]
 [[code](https://github.com/yathAg/set-valued-3dvg)]
 [2026.12]
  
-:boom:**ArtField:** Lian Fu, Shuxiang Xie, Itsuki Hirako, Lun Miao, Takeshi Oishi.<br />
+- **ArtField:** Lian Fu, Shuxiang Xie, Itsuki Hirako, Lun Miao, Takeshi Oishi.<br />
 "ArtField: Novel View Synthesis with Articulated Motion via Implicit Neural Representations." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.05011)]
 [2026.12]
  
-:boom:**Dr. SAM3:** Sangwoo Youn, Xiaoke Huang, Joonhyuk Seo, Fei Xia, Alvaro A. Cardenas, Yuyin Zhou.<br />
+- **Dr. SAM3:** Sangwoo Youn, Xiaoke Huang, Joonhyuk Seo, Fei Xia, Alvaro A. Cardenas, Yuyin Zhou.<br />
 "Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.06248)]
 [[code](https://ucsc-vlaa.github.io/Dr.SAM3)]
 [2026.12]
 
-:boom:**PhraseSAM:** Zining Zhu, Shukai Yang, Haoxuan Li, Yi Sun, Junbo Ba, Xiuwei Zhang.<br />
+- **PhraseSAM:** Zining Zhu, Shukai Yang, Haoxuan Li, Yi Sun, Junbo Ba, Xiuwei Zhang.<br />
 "PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.36989)]
 [[code](https://github.com/crosage/phrasesam)]
 [2026.12]
 
-:boom:**VIGIL:** Valay Bundele, Susmit Agrawal, Mehran Hosseinzadeh, Hendrik P. A. Lensch.<br />
+- **VIGIL:** Valay Bundele, Susmit Agrawal, Mehran Hosseinzadeh, Hendrik P. A. Lensch.<br />
 "Evidence-Driven Failure Diagnosis and Recovery for Video Object Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.38601)]
 [[code](https://valaybundele.github.io/VIGIL)]
 [2026.12]
 
-:boom:**IDSplat2:** Mahan Rafidashti, Maryam Fatemi, Lars Hammarstrand.<br />
+- **IDSplat2:** Mahan Rafidashti, Maryam Fatemi, Lars Hammarstrand.<br />
 "Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.38675)]
 [[code](XXXXXXXXXXXXXXXXXXXXXX)]
 [2026.12]
  
-:boom:**AA-OCTSeg:** Yang Zhang, Rong Zhou, Qingyu Chen.<br />
+- **AA-OCTSeg:** Yang Zhang, Rong Zhou, Qingyu Chen.<br />
 "AA-OCTSeg: An Anatomy-Aware Framework for Cross-Device Optical Coherence Tomography Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.40119)]
 [[code](https://github.com/Yale-BIDS-Chen-Lab/yzjaxon-DA-OCT-Challenge-MICCAI-2026)]
 [2026.12]
 
-:boom:** Boundary-SAM:** Kent Gauen, Sara Fridovich-Keil.<br />
+- **Boundary-SAM:** Kent Gauen, Sara Fridovich-Keil.<br />
 "Boundary Adaptation for Sparse Segmentation Refinement." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.00311)]
 [[code](https://github.com/gauenk/badapt)]
 [2026.12]
 
-:boom:**ShelfOOSVLM:** Jiuhong Xiao, Abhay Doke, Vinod Kulathumani.<br />
+- **ShelfOOSVLM:** Jiuhong Xiao, Abhay Doke, Vinod Kulathumani.<br />
 "Structured Multi-Modal Prompting for Vision-Language Reasoning in Complex Retail Scenes: Out-of-Stock Prediction as a Case Study." WACV Workshop (2026).
 [[paper](https://arxiv.org/abs/2612.00863)]
 [2026.12]
  
-:boom:**Redraft:** Xinrun Li, Jianyun Xu, Xingliang Liu, Xianming Zeng, Su Wang, Varun Ojha, Yang Long.<br />
+- **Redraft:** Xinrun Li, Jianyun Xu, Xingliang Liu, Xianming Zeng, Su Wang, Varun Ojha, Yang Long.<br />
 "Redraft, Don't Resample: When Test-Time Compute Scales in Generative 3D Reconstruction." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.01457)]
 [[code](https://xr-lee.github.io/redraft-demo/)]
 [2026.12]
  
-:boom:**Mat-PMG:** Guanlin Shen, Jingwei Huang, Hao Pan, Bin Wang.<br />
+- **Mat-PMG:** Guanlin Shen, Jingwei Huang, Hao Pan, Bin Wang.<br />
 "Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.01532)]
 [[code](https://github.com/SerCharles/Mat-PMG)]
 [2026.12]
 
-:boom:**W2M:** Yejie Guo, Haobo Yuan, Haotao Wang, Chung-Chi Tsai, Lee Hsin-Ying, Ming-Hsuan Yang.<br />
+- **W2M:** Yejie Guo, Haobo Yuan, Haotao Wang, Chung-Chi Tsai, Lee Hsin-Ying, Ming-Hsuan Yang.<br />
 "Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.02971)]
 [[code](https://github.com/gyj155/W2M)]
 [2026.12]
  
-:boom:** PHALP++:** Václav Knapp, Neerja Thakkar, Jitendra Malik.<br />
+- **PHALP++:** Václav Knapp, Neerja Thakkar, Jitendra Malik.<br />
 "Remembering Faces for Long-Range Human Tracking." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.04681)]
 [2026.12]
 
-:boom:**QD-Grasp 2:** Alessandro Tarsi, Mohamed Amine Marnissi, Mahdi Khoramshahi, Stephane Doncieux.<br />
+- **QD-Grasp 2:** Alessandro Tarsi, Mohamed Amine Marnissi, Mahdi Khoramshahi, Stephane Doncieux.<br />
 "Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.04702)]
 [[code](https://aletarsi.github.io/grasp_unknown_objects/)]
 [2026.12]
 
-:boom:**CoMT:** Bomin Wei, Junwei Yu, Yiming Qin, Konstantinos Kallidromitis, Jiaxin Ge, Trevor Darrell, XuDong Wang.<br />
+- **CoMT:** Bomin Wei, Junwei Yu, Yiming Qin, Konstantinos Kallidromitis, Jiaxin Ge, Trevor Darrell, XuDong Wang.<br />
 "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.04778)]
 [2026.12]
  
-:boom:**Pixel2Primitives:** Jinhui Yin, Daozhu Dong, Yiqun Kou, Kehan HU, Baoxiang Du, Xu He, Danni Yang, Erfei Cui, Guanzhou Chen, Yuanqi Li, Yanwen Guo, Zhihang Zhong, Lei Yang, Hongjie Zhang, Qi Zhang.<br />
+- **Pixel2Primitives:** Jinhui Yin, Daozhu Dong, Yiqun Kou, Kehan HU, Baoxiang Du, Xu He, Danni Yang, Erfei Cui, Guanzhou Chen, Yuanqi Li, Yanwen Guo, Zhihang Zhong, Lei Yang, Hongjie Zhang, Qi Zhang.<br />
 "Pixel2Primitives: Geometry-Aware Reconstruction of Editable Scientific Figures." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.05044)]
 [2026.12]
  
-:boom:**IRRADIA:** Simone Raciti, Michele Martinazzo, Giovanni De Cillis, Alberto Ortolani, Cristina Sgattoni, Stefano Della Fera, Tiziano Maestri, Guido Masiello, Alberto Carrassi.<br />
+- **IRRADIA:** Simone Raciti, Michele Martinazzo, Giovanni De Cillis, Alberto Ortolani, Cristina Sgattoni, Stefano Della Fera, Tiziano Maestri, Guido Masiello, Alberto Carrassi.<br />
 "IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.05495)]
 [2026.12]
 
-:boom:**ROTE:** Zhanshi Zhu, Shuonan Qiang, Kuanquan Wang, Shuo Li.<br />
+- **ROTE:** Zhanshi Zhu, Shuonan Qiang, Kuanquan Wang, Shuo Li.<br />
 "ROTE: Routing-Timescale Framework for Balanced Expert Allocation in MoE-Based Continual Segmentation." MICCAI (2026).
 [[paper](https://github.com/PerceptionComputingLab/ROTE)]
 [[code](https://github.com/PerceptionComputingLab/ROTE)]
 [2026.12]
 
-:boom:Justin Jinchuan Zheng, Hansheng Liu, Marcus Wu, Haotian Li, Anna Stuhlmacher, Ana Dyreson, Joshua M. Pearce.<br />
+- Justin Jinchuan Zheng, Hansheng Liu, Marcus Wu, Haotian Li, Anna Stuhlmacher, Ana Dyreson, Joshua M. Pearce.<br />
 "Individual-plant snap bean yield estimation from smartphone RGB images under agrivoltaic shading using canopy traits and frozen DINOv2." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.00745)]
 [2026.12]
  
-:boom:**BBPS-PriSeg:** Yi Xiao, Zhiyu Dong, Chenye Zheng, Sheng Lian, Danian Ji, Linhai Zhuo.<br />
+- **BBPS-PriSeg:** Yi Xiao, Zhiyu Dong, Chenye Zheng, Sheng Lian, Danian Ji, Linhai Zhuo.<br />
 "Boston Bowel Preparation Scale-Guided Semantic Priors for Prompt-Free Fecal Segmentation in Colonoscopy Images." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.01054)]
 [2026.12]
  
-:boom:Shideh Maleki, Mohammad Reza Mohammadi, Mohsen Soryani.<br />
+- Shideh Maleki, Mohammad Reza Mohammadi, Mohsen Soryani.<br />
 "Dense-Prompt-Guided Adaptation of the Segment Anything Model for Fully Automatic Multiple Sclerosis Lesion Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.01435)]
 [2026.12]
 
-:boom:**SAM-WM:** Lorenzo Bianchi, Luca Barsellotti, Fabrizio Falchi, Nicola Messina, Fabio Carrara.<br />
+- **SAM-WM:** Lorenzo Bianchi, Luca Barsellotti, Fabrizio Falchi, Nicola Messina, Fabio Carrara.<br />
 "World Models on Segmentation Features enable Mask-Guided Planning." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.01651)]
 [[code](https://lorebianchi98.github.io/SAM-WM/)]
 [2026.12]
  
-:boom:**SAM1K:** Kaining Ying, Henghui Ding.<br />
+- **SAM1K:** Kaining Ying, Henghui Ding.<br />
 "Tracking over a Thousand Objects with Frozen SAM." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.01656)]
 [[code](https://github.com/FudanCVL/SAM1K)]
@@ -544,72 +581,72 @@ If you find our work useful in your research, please consider citing:
 [[data](https://huggingface.co/datasets/FudanCVL/MOSE1K)]
 [2026.12]
 
-:boom:**ReliableSAM-RS:** Youlin Li, Hongjie He, Yu Li, Tianlong Liang, Jingyu Zhao, Jonathan Li.<br />
+- **ReliableSAM-RS:** Youlin Li, Hongjie He, Yu Li, Tianlong Liang, Jingyu Zhao, Jonathan Li.<br />
 "ReliableSAM-RS: Learning When and How to Repair Remote Sensing Masks." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.02047)]
 [2026.12]
 
-:boom:**MARS:** Yufei Deng, Youmin Zhang, Junchao Yuan, Chenyang Fu, Yuchen Wan, Rong Xiao, Fabio Tosi, Matteo Poggi.<br />
+- **MARS:** Yufei Deng, Youmin Zhang, Junchao Yuan, Chenyang Fu, Yuchen Wan, Rong Xiao, Fabio Tosi, Matteo Poggi.<br />
 "MARS: Segment Anything via Correspondence Matching." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.02457)]
 [[code](https://github.com/RawmanticAI/MARS1.0)]
 [2026.12]
  
-:boom:Nicholas A. Welsh, Lennon J. Shikhman, Ryan T. White.<br />
+- Nicholas A. Welsh, Lennon J. Shikhman, Ryan T. White.<br />
 "Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection." AIAA SciTech(2026).
 [[paper](https://arxiv.org/abs/2612.02787)]
 [2026.12]
  
-:boom:Zongze Wu, Chao Qu, Jingyuan Zhang, Baofeng Jia, Xiaoyu Chen, Jing Han.<br />
+- Zongze Wu, Chao Qu, Jingyuan Zhang, Baofeng Jia, Xiaoyu Chen, Jing Han.<br />
 "Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation." AAAI (2026).
 [[paper](https://arxiv.org/abs/2612.03261)]
 [2026.12]
 
-:boom:**FFSeg:** Yifan Zhang, Haoying Zeng, Zhiguo Jiang, Gemine Vivone, Haopeng Zhang.<br />
+- **FFSeg:** Yifan Zhang, Haoying Zeng, Zhiguo Jiang, Gemine Vivone, Haopeng Zhang.<br />
 "FFSeg: Freeze-and-Fuse for Remote Sensing Reasoning Segmentation." ArXiv (2026).
 [[paper](https://github.com/zhangyifan25/FFSeg)]
 [[code](https://arxiv.org/abs/2612.03399)]
 [2026.12]
  
-:boom:**D2-SAM3:** Jiahao Nie, Yun Xing, Wenbin An, Yi Yu, Qixin Zhang, Yap-Peng Tan, Alex C. Kot, Ling Shao, Shijian Lu.<br />
+- **D2-SAM3:** Jiahao Nie, Yun Xing, Wenbin An, Yi Yu, Qixin Zhang, Yap-Peng Tan, Alex C. Kot, Ling Shao, Shijian Lu.<br />
 "Cross-Domain Few-Shot Segmentation via Dual-level Distillation on SAM3." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.03468)]
 [2026.12]
 
-:boom:**GMPP:** Chuang Jia, Jian Xue, Xiuyuan Zhu, Shun Mao, Zihao Huang, Meng Yang, Ke Lu.<br />
+- **GMPP:** Chuang Jia, Jian Xue, Xiuyuan Zhu, Shun Mao, Zihao Huang, Meng Yang, Ke Lu.<br />
 "GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.05237)]
 [[code](https://github.com/Mentholatum/GMPP)]
 [2026.12]
 
-:boom:**HESTIA:** Jamiul Rashid, Mollah Md. Saif, Hiranmoy Roy Rudra, Debjati Bhowmik, Md. Rafid Khan, Shahriar Hossain, Md. Khalilur Rahman, Md. Golam Rabiul Alam.<br />
+- **HESTIA:** Jamiul Rashid, Mollah Md. Saif, Hiranmoy Roy Rudra, Debjati Bhowmik, Md. Rafid Khan, Shahriar Hossain, Md. Khalilur Rahman, Md. Golam Rabiul Alam.<br />
 "HESTIA: Temporally Consistent 3D Annotation of Dense Urban Traffic with Vision Language Verification." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.35146)]
 [2026.12]
  
-:boom:**RPP-SAM:** Donghang Lyu, Zichen Zhang, Oleh Dzyubachyk, Marius Staring.<br />
+- **RPP-SAM:** Donghang Lyu, Zichen Zhang, Oleh Dzyubachyk, Marius Staring.<br />
 "Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.37682)]
 [[code](XXXXXXXXXXXXXXXXXXXXXX)]
 [2026.12]
 
-:boom:Javier Guinea-Pérez, Alessandro Ceressi, Anaida Fernández García, Pablo Perdomo Quinteiro, Fedrico Alvarez.<br />
+- Javier Guinea-Pérez, Alessandro Ceressi, Anaida Fernández García, Pablo Perdomo Quinteiro, Fedrico Alvarez.<br />
 "Do Segmentation Encoders Learn Diagnostic Representations? A Skin-Lesion Classification Study." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.36242)]
 [2026.12]
  
-:boom:**SnapMat:** Shijun Li, Yixin Yang, Yiheng Lin, Siyu Jiao, Zixin Ma, Yao Zhao, Yunchao Wei.<br />
+- **SnapMat:** Shijun Li, Yixin Yang, Yiheng Lin, Siyu Jiao, Zixin Ma, Yao Zhao, Yunchao Wei.<br />
 "SnapMat: Native-Resolution Video Matting via Context-Guided Sparse Refinement." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.37667)]
 [[code](https://snapmat.github.io/)]
 [2026.12]
 
-:boom:**SGG:** Fu Rong, Fengyuan Liu, Meng Lan, Cong Yang, Qian Zhang, Lefei Zhang.<br />
+- **SGG:** Fu Rong, Fengyuan Liu, Meng Lan, Cong Yang, Qian Zhang, Lefei Zhang.<br />
 "SGG: Semantically Grounded Generation for Referring Video Object Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2611.40670)]
 [2026.12]
 
-:boom:**SAMVAS:** Eunjin Son, Sang Jun Lee.<br />
+- **SAMVAS:** Eunjin Son, Sang Jun Lee.<br />
 "Adapting SAM2 for Video Amodal Segmentation with Self-Guided Temporal Propagation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.04970)]
 [2026.12]
