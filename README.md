@@ -380,6 +380,51 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**Harness4D:** Hao Lou, Chengyu Zhang.<br />
+"Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.08678)]
+[[code](https://github.com/zcychar/Real2SimAgent)]
+[2026.12]
+ 
+:boom:**OmniHMR:** Agelos Kratimenos, Georgios Chatzichristodoulou, Yufu Wang, Petros Maragos, Kostas Daniilidis.<br />
+"OmniHMR: Non-parametric Human Mesh Recovery across Ages and Anatomies." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.13981)]
+[2026.12]
+
+:boom:**SAM4D:** Artur Jesslen, Berke Ceylan, León Begiristain, Adam Kortylewski.<br />
+"SAM 4D: Temporally Coherent Online Object Reconstruction." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.12129)]
+[[code](https://genintel.github.io/SAM4D)]
+[2026.12]
+ 
+:boom:**GroupMedSAM:** Anghong Du, Nay Aung, Theodoros N. Arvanitis, Colin Watts, Jonathan N. Townend, Richard P. Steeds, Joao A. C. Lima, Steffen E. Petersen, Alastair K. Denniston, Alejandro F. Frangi, Le Zhang.<br />
+"GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.14050)]
+[[code](https://github.com/AnghongDu/GroupMedSAM)]
+[2026.12]
+
+:boom:Yingyi Chou, Shin-Jye Lee, Michał Woźniak.<br />
+"Layer-Wise Analysis of SAM 2.1 Hiera-B+ Visual Encoder Representations for Flow-Based Anomaly Localization." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.14147)]
+[2026.12]
+ 
+:boom:Ankit Kumar Upadhyay, Fedor Zolotarev, Ekaterina Nepovinnykh, David Kimiti, Martha Fischer, Daniel Rubenstein, Charles V. Stewart.<br />
+"Data-Efficient Attribute Classification for Wildlife Re-Identification with Vision Foundation Models." ECCVW (2026).
+[[paper](https://arxiv.org/abs/2612.14262)]
+[2026.12]
+
+:boom:**MGA:** Mohammedkaif Mohammedrafiq Kalagond, Niramay M. Patel, Rajeev Ranjan Dwivedi, Akshay Agarwal, Vinod K. Kurmi.<br />
+"Mask-Guided Weighted Pooling: Neutralizing Background Shortcuts via External Vision Priors." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.14837)]
+[[code](https://github.com/Mohammedkaif2004/Mask_guided_attention)]
+[2026.12]
+ 
+:boom:**RoboLive:** Bingxuan Li, Yizhuo Wu, Siqi Song, Rui Yang, Tong Zhang, Huan Zhang.<br />
+"RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.15093)]
+[[code](https://robolive-latent2target.github.io/)]
+[2026.12]
+
 :boom:**SAMTeacher:** Xinglin Han, Qing Zhang, Luyang Tian, Jiayun Wu.<br />
 "SAMTeacher: Student-Conditioned Online Pseudo-Label Regeneration for Weakly Supervised Camouflaged Object Detection." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.08905)]
