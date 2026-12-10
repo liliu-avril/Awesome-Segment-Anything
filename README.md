@@ -456,7 +456,7 @@ If you find our work useful in your research, please consider citing:
 [[paper](https://arxiv.org/abs/2612.14860)]
 [2026.12]
 
-:boom:**EchoPed-Agent:** https://arxiv.org/abs/2612.14933.<br />
+:boom:**EchoPed-Agent:** Bo Xu, Quanhao Zhu, Rui Lin, Boling Zhu, Jiuyan Sun, Xinyu Wang, Hongfei Lin, Feng Xia.<br />
 "EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis." AAAI (2026).
 [[paper](https://arxiv.org/abs/2612.14933)]
 [[code](https://github.com/zhuqh19/EchoPed-Agent)]
