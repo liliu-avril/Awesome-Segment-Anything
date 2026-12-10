@@ -440,6 +440,18 @@ If you find our work useful in your research, please consider citing:
 [[paper](https://arxiv.org/abs/2612.14262)]
 [2026.12]
 
+:boom:**MICS-Bench:** Huamin Wang, Rongzhao Zhang, Jie Xu, Hanyu Jiang, Wenjun Liao, Shichuan Zhang, Shaoting Zhang, Guotai Wang.<br />
+"MICS-Bench: A Benchmark of Foundation Models for Medical In-Context Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.13165)]
+[[code](https://github.com/hilab-git/MICS-Bench)]
+[2026.12]
+
+:boom:Jiasheng Shi, Andrew Lu, Bharath Hariharan.<br />
+"Lost in the Sauce of Clutter: An Overlooked Gap in Multi-Modal Object Detection." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.12120)]
+[[code](https://huggingface.co/datasets/JiashengShi/Lost-in-the-Sauce-of-Clutter)]
+[2026.12]
+
 :boom:**MGA:** Mohammedkaif Mohammedrafiq Kalagond, Niramay M. Patel, Rajeev Ranjan Dwivedi, Akshay Agarwal, Vinod K. Kurmi.<br />
 "Mask-Guided Weighted Pooling: Neutralizing Background Shortcuts via External Vision Priors." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.14837)]
