@@ -380,6 +380,22 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**HoloCode:** Hanlin Chen, Chung-Ching Lin, Yuyang Zhao, Dongyue Lu, Zhengyuan Yang, Xiaofei Wang, Kevin Lin, Zhendong Wang, Yu Yang, Lijuan Wang.<br />
+"HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation." NeurIPS (2026).
+[[paper](https://arxiv.org/abs/2612.11499)]
+[[code](https://holocode3d.github.io/)]
+[2026.12]
+
+:boom:**SAMCAD:** Zhengjie Liu, Jianing Zhang, Li Wang, Jie Wang, Tianxiao Cheng, Ruifeng Luo, Xianzhong Zhao.<br />
+"SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.09474)]
+[2026.12]
+ 
+:boom:**FAR-1:** FAR Technical Staff.<br />
+"FAR-1: a robotics-native omni-model." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.06623)]
+[2026.12]
+
 :boom:**Harness4D:** Hao Lou, Chengyu Zhang.<br />
 "Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.08678)]
