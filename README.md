@@ -380,6 +380,17 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**SAM2Seq:** Zijie Shen, Aiwen Liu, Chengguang Zhu.<br />
+"SAM2Seq: Object-Aware Multi-Path Reasoning for Few-Shot Medical Image Segmentation." AAAI (2026).
+[[paper](https://arxiv.org/abs/2612.10572)]
+[2026.12]
+
+:boom:**S2Vol:** Huamin Wang, Jianghao Wu, Wenjun Liao, Shichuan Zhang, Rongzhao Zhang, Jie Xu, Guotai Wang.<br />
+"3D Few-Shot Medical Image Segmentation via Minimal-Context Annotation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.13244)]
+[[code](XXXXXXXXXXXXXXXXXXXXXX)]
+[2026.12]
+
 :boom:**HoloCode:** Hanlin Chen, Chung-Ching Lin, Yuyang Zhao, Dongyue Lu, Zhengyuan Yang, Xiaofei Wang, Kevin Lin, Zhendong Wang, Yu Yang, Lijuan Wang.<br />
 "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation." NeurIPS (2026).
 [[paper](https://arxiv.org/abs/2612.11499)]
