@@ -380,6 +380,11 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:Yaying Chen, Kelu Yao, Zhenxin Qin, Junxiao Xue, Chenghui Lv, Yekai Huang, Xiangyang Miao, Shanji Liu, Wen Shen, Chao Li.<br />
+"Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.16722)]
+[2026.12]
+
 :boom:**SAM2Seq:** Zijie Shen, Aiwen Liu, Chengguang Zhu.<br />
 "SAM2Seq: Object-Aware Multi-Path Reasoning for Few-Shot Medical Image Segmentation." AAAI (2026).
 [[paper](https://arxiv.org/abs/2612.10572)]
