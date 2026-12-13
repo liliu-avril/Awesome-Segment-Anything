@@ -380,6 +380,12 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**SAM2-AMML:** Yifan Sun, et al.<br />
+"SAM2-assisted multi-modality learning for large-scale MLS point cloud semantic segmentation in street-level scenes." ArXiv (2026).
+[[paper](https://www.sciencedirect.com/science/article/pii/S1569843226006187)]
+[[code](https://github.com/sssssyf/SAM2-AMML)]
+[2026.12]
+
 :boom:Yaying Chen, Kelu Yao, Zhenxin Qin, Junxiao Xue, Chenghui Lv, Yekai Huang, Xiangyang Miao, Shanji Liu, Wen Shen, Chao Li.<br />
 "Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.16722)]
