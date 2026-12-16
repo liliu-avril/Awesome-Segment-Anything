@@ -380,6 +380,33 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**EmbroiderAnything:** Rafael Bischof, Liu Zhenyuan, Nicola Spirig, Dominik Stoll, Fábio Porfírio, Bernd Bickel.<br />
+"EmbroiderAnything: Machine-Ready Embroidery Patterns from Images in the Wild." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.17744)]
+[[code](https://github.com/rbischof/EmbroiderAnything)]
+[2026.12]
+ 
+:boom:**LesionCompass:** Théo Danielou, Antoine Saporta, Pierre Manceron, Corentin Dancette.<br />
+"LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.18862)]
+[[code](https://github.com/raidium-med/LesionCompass)]
+[2026.12]
+
+:boom: Aryo Zare, Emil Mededovic, Jan-Theile Suhren, Johannes Stegmaier, René H. Tolba, Lisa Ernst.<br />
+"Parameter-Efficient Adaptation of SAM-3 for Renal Tubule Segmentation: Cross-Species Generalization and Instance-Level Comparison with nnU-Net." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.22134)]
+[2026.12]
+ 
+:boom:**ESTD:** Kexin Bao, Zhongqi Wang, Jie Zhang, Shiguang Shan, Xilin Chen.<br />
+"Enhanced Spatial and Temporal Disruption for Universal Adversarial Attack on SAM2." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.23786)]
+[2026.12]
+
+:boom:**ReSight:** Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi.<br />
+"ReSight: Agentic Tracking for Referring Video Object Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.25148)]
+[2026.12]
+
 :boom:**SAM2-AMML:** Yifan Sun, et al.<br />
 "SAM2-assisted multi-modality learning for large-scale MLS point cloud semantic segmentation in street-level scenes." ArXiv (2026).
 [[paper](https://www.sciencedirect.com/science/article/pii/S1569843226006187)]
