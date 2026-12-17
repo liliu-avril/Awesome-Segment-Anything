@@ -380,6 +380,22 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**GUTooth:** Wangyang Xu, Xin Qiao, Chenyou Wan, Kun Qi, Chenyang Ge, Shaoyi Du.<br />
+"GUTooth: 3D Teeth Segmentation via Geometric Unwrapping." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.18635)]
+[[code](https://github.com/MGHus4473/GUTooth)]
+[2026.12]
+
+:boom:Hasan Jahanifar, Hasan Mirzakhaninafchi, Wesley M. Porter, Denis O. Kiobia, Glen C. Rains.<br />
+"Human-in-the-loop instance dataset curation for sticky-trap pest imagery using segmentation proposals and active learning." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.19398)]
+[2026.12]
+ 
+:boom:**VC-SAM2-UNet:** Ziqi Zhao, Zhenghao Jiang, Camilla Fazi, Netzahualcoyotl Hernandez-Cruz.<br />
+"VC-SAM2-UNet: View-Conditioned SAM2-UNet for Multi-Label Fetal Cardiac Ultrasound Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.25894)]
+[2026.12]
+
 :boom:**CamoPoint:** Yanfeng Liu, Qiwei Ma, Quanlin Chen, Xichuan Zhang, Ke Yang, Puhong Duan, Xudong Kang.<br />
 "CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.18055)]
