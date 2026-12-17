@@ -380,6 +380,12 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**GeoScoutAgent:** Atul Dev, Shivank Garg, Gaurav Kumar Nayak.<br />
+"When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation." TMLR (2026).
+[[paper](https://arxiv.org/abs/2612.24920)]
+[[code](https://atulgithub2.github.io/GeoScoutAgent/)]
+[2026.12]
+
 :boom:**GUTooth:** Wangyang Xu, Xin Qiao, Chenyou Wan, Kun Qi, Chenyang Ge, Shaoyi Du.<br />
 "GUTooth: 3D Teeth Segmentation via Geometric Unwrapping." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.18635)]
