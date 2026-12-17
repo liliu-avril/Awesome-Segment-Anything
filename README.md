@@ -380,6 +380,23 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**CamoPoint:** Yanfeng Liu, Qiwei Ma, Quanlin Chen, Xichuan Zhang, Ke Yang, Puhong Duan, Xudong Kang.<br />
+"CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.18055)]
+[2026.12]
+
+:boom:**MSP:** Dengzhe Hou, Kazunori D Yamada.<br />
+"MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.20369)]
+[[code](https://github.com/dengzhe-hou/Model-Space-Programming)]
+[2026.12]
+ 
+:boom:**OHIF-AI:** Jaeyoung Cho, et al.<br />
+"Promptable interactive segmentation for 3D tumour delineation: a systematic benchmark and international multi-reader study." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.19190)]
+[[code](https://github.com/CCI-Bonn/OHIF-AI)]
+[2026.12]
+
 :boom:**STREAMST-WM:** Xingdong Li, Junyu Chen, Jiaxiang Zhou, Fangming Zhao, Xiaofei Yue, Ziming Zhao.<br />
 "Fast World Models Without Losing Sight of Objects." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.20875)]
