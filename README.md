@@ -3136,7 +3136,13 @@ If you find our work useful in your research, please consider citing:
 [[paper](https://arxiv.org/abs/2607.02096)]
 [[code](https://github.com/shunya-kato/LongEgoRefer)]
 [2026.06]
- 
+
+- **LazyMCoT:** Yifan Wang, Peiming Li, Shiyu Li, Zhiyuan Hu, Xiaochen Yang, Wenming Yang, Yang Tang, Zheng Wei.<br />
+"Focus When Necessary: Adaptive Routing and Collaborative Grounding for Training-Free Visual Grounding." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2606.16158)]
+[[code](https://github.com/TencentBAC/LazyMCoT)]
+[2026.06]
+
 - **MMIR-TCM:** Lihui Luo, Joongwon Chae, Ziyan Chen, Yang Liu, Siyi Cheng, Weihan Gao, Zelin Zeng, Xiaoming Yin, Samaneh Beheshti Kashi, Dongmei Yu, Lian Zhang, Jing Sui, Zeming Liang, Jiansong Ji, Peter E. Lobie, Peiwu Qin.<br />
 "MMIR-TCM: Memory-Integrated Multimodal Inference and Retrieval for TCM Clinical Decision Support." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2607.01814)]
