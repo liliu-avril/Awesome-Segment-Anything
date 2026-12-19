@@ -380,6 +380,22 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:Jae-Woo Kim, Hyeongbeom Kim, Ue-Hwan Kim.<br />
+"Your Large Vision-Language Model Already Knows How to Localize Changes." ICLR (2026).
+[[paper](https://arxiv.org/abs/2612.28977)]
+[2026.12]
+ 
+:boom:Wei Liu, Jianyang Tang, Leia Stirling.<br />
+"Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.27440)]
+[2026.12]
+ 
+:boom:**Robuster SAM:** Qi Song, Yingjie Lu, Ziyuan Luo, Ka Chun Cheung, Simon See, Renjie Wan.<br />
+"Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation." TMLR (2026).
+[[paper](https://arxiv.org/abs/2612.29075)]
+[[code](https://github.com/qsong2001/robuter-sam)]
+[2026.12]
+
 :boom:**GeoScoutAgent:** Atul Dev, Shivank Garg, Gaurav Kumar Nayak.<br />
 "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation." TMLR (2026).
 [[paper](https://arxiv.org/abs/2612.24920)]
