@@ -380,6 +380,27 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:Zimo Xu, Xiuxi Pan.<br />
+"Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.26381)]
+[2026.12]
+
+:boom:**3BG:** Chuhan Jiao, Xiaofu Jin, Yao Wang, Andreas Bulling.<br />
+"How Much Do Human Body Priors Inform 3D Gaze?." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.26668)]
+[[code](https://chuhan-jiao.github.io/3bg/)]
+[2026.12]
+ 
+:boom:**TeleMatte:** Prakrut Patel, Ryan Krasinski, Haoze Li, Katie Sugg, Shikha Vyas, Shreya Ravi, Mengnan Wang, Miao Song, Roni Sengupta.<br />
+"TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.27925)]
+[2026.12]
+ 
+:boom:Kaouther Mouheb, Gennady V. Roshchupkin, Racha Badreddine, Myrthe F. van Haaften, Wenjie Kang, Stefan Klein, Esther E. Bron, for the Alzheimer's Disease Neuroimaging Initiative.<br />
+"Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.28298)]
+[2026.12]
+
 :boom:Jae-Woo Kim, Hyeongbeom Kim, Ue-Hwan Kim.<br />
 "Your Large Vision-Language Model Already Knows How to Localize Changes." ICLR (2026).
 [[paper](https://arxiv.org/abs/2612.28977)]
