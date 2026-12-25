@@ -380,6 +380,11 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:**CoordUp:** ICLR 2027 Conference Submission31064 Authors.<br />
+"CoordUp : Upsampling Any Feature Beyond the Megapixel Regime." ICLR (2027).
+[[paper](https://openreview.net/forum?id=jbpfiDdn6c)]
+[2026.12]
+
 :boom:Zimo Xu, Xiuxi Pan.<br />
 "Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.26381)]
