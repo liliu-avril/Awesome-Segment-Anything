@@ -380,142 +380,180 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2026
+:boom:Simon Ravé, Pejman Rasti, David Rousseau.<br />
+"Don't Judge a Box by Its IoU: Truncation Breaks Segment Anything." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.32521)]
+[2026.12]
+ 
+:boom:**AwSAM:** Deepank Kumar Singh, Anurag Nihal, Vedhus Hoskere.<br />
+"AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3 ." ICLR (2026).
+[[paper](https://arxiv.org/abs/2612.33114)]
+[2026.12]
+ 
+:boom:**UOVSAM:** Heyu Sun, Hao Zhu, Xinyuan Liu, Wei Zhang, Wenbin Liao, Feng Dai.<br />
+"Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3 ." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.34499)]
+[[code](https://github.com/1upsteam1/UOVSAM)]
+[2026.12]
+
+:boom: Jaein Lee, YoungJoon Yoo.<br />
+"Where Precision Matters: Selection-Regret Learning for Quantized SAM 2 ."  ICLR (2026).
+[[paper](https://arxiv.org/abs/2612.36310)]
+[[code](https://github.com/jaein4722/where-precision-matters)]
+[2026.12]
+ 
+:boom:**TRACE:** Zongyu Yang, Haitao Li, Li Yan, Yi Yang, Haozhu Kong, Haiyan Gu.<br />
+"TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection ." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.36376)]
+[2026.12]
+ 
+:boom:**CarboSAMY:** Ethan T. Xiong, Nishan Sapkota, James Tordiff, Timothy A. Sipkens, Steven N. Rogak.<br />
+"CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.37530)]
+[2026.12]
+
+:boom:**ERA-Rail:** Yu Fang, Pan Tao, Tianrui Li, Fan Min, Xin Wang.<br />
+"ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.40333)]
+[[code](https://github.com/FreddyDylan/ERA-Rail)]
+[2026.12]
+
 :boom:**CoordUp:** ICLR 2027 Conference Submission31064 Authors.<br />
 "CoordUp : Upsampling Any Feature Beyond the Megapixel Regime." ICLR (2027).
 [[paper](https://openreview.net/forum?id=jbpfiDdn6c)]
 [2026.12]
 
-:boom:Zimo Xu, Xiuxi Pan.<br />
+- Zimo Xu, Xiuxi Pan.<br />
 "Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.26381)]
 [2026.12]
 
-:boom:**3BG:** Chuhan Jiao, Xiaofu Jin, Yao Wang, Andreas Bulling.<br />
+- **3BG:** Chuhan Jiao, Xiaofu Jin, Yao Wang, Andreas Bulling.<br />
 "How Much Do Human Body Priors Inform 3D Gaze?." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.26668)]
 [[code](https://chuhan-jiao.github.io/3bg/)]
 [2026.12]
  
-:boom:**TeleMatte:** Prakrut Patel, Ryan Krasinski, Haoze Li, Katie Sugg, Shikha Vyas, Shreya Ravi, Mengnan Wang, Miao Song, Roni Sengupta.<br />
+- **TeleMatte:** Prakrut Patel, Ryan Krasinski, Haoze Li, Katie Sugg, Shikha Vyas, Shreya Ravi, Mengnan Wang, Miao Song, Roni Sengupta.<br />
 "TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.27925)]
 [2026.12]
  
-:boom:Kaouther Mouheb, Gennady V. Roshchupkin, Racha Badreddine, Myrthe F. van Haaften, Wenjie Kang, Stefan Klein, Esther E. Bron, for the Alzheimer's Disease Neuroimaging Initiative.<br />
+- Kaouther Mouheb, Gennady V. Roshchupkin, Racha Badreddine, Myrthe F. van Haaften, Wenjie Kang, Stefan Klein, Esther E. Bron, for the Alzheimer's Disease Neuroimaging Initiative.<br />
 "Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.28298)]
 [2026.12]
 
-:boom:Jae-Woo Kim, Hyeongbeom Kim, Ue-Hwan Kim.<br />
+- Jae-Woo Kim, Hyeongbeom Kim, Ue-Hwan Kim.<br />
 "Your Large Vision-Language Model Already Knows How to Localize Changes." ICLR (2026).
 [[paper](https://arxiv.org/abs/2612.28977)]
 [2026.12]
  
-:boom:Wei Liu, Jianyang Tang, Leia Stirling.<br />
+- Wei Liu, Jianyang Tang, Leia Stirling.<br />
 "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.27440)]
 [2026.12]
  
-:boom:**Robuster SAM:** Qi Song, Yingjie Lu, Ziyuan Luo, Ka Chun Cheung, Simon See, Renjie Wan.<br />
+- **Robuster SAM:** Qi Song, Yingjie Lu, Ziyuan Luo, Ka Chun Cheung, Simon See, Renjie Wan.<br />
 "Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation." TMLR (2026).
 [[paper](https://arxiv.org/abs/2612.29075)]
 [[code](https://github.com/qsong2001/robuter-sam)]
 [2026.12]
 
-:boom:**GeoScoutAgent:** Atul Dev, Shivank Garg, Gaurav Kumar Nayak.<br />
+- **GeoScoutAgent:** Atul Dev, Shivank Garg, Gaurav Kumar Nayak.<br />
 "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation." TMLR (2026).
 [[paper](https://arxiv.org/abs/2612.24920)]
 [[code](https://atulgithub2.github.io/GeoScoutAgent/)]
 [2026.12]
 
-:boom:**GUTooth:** Wangyang Xu, Xin Qiao, Chenyou Wan, Kun Qi, Chenyang Ge, Shaoyi Du.<br />
+- **GUTooth:** Wangyang Xu, Xin Qiao, Chenyou Wan, Kun Qi, Chenyang Ge, Shaoyi Du.<br />
 "GUTooth: 3D Teeth Segmentation via Geometric Unwrapping." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.18635)]
 [[code](https://github.com/MGHus4473/GUTooth)]
 [2026.12]
 
-:boom:Hasan Jahanifar, Hasan Mirzakhaninafchi, Wesley M. Porter, Denis O. Kiobia, Glen C. Rains.<br />
+- Hasan Jahanifar, Hasan Mirzakhaninafchi, Wesley M. Porter, Denis O. Kiobia, Glen C. Rains.<br />
 "Human-in-the-loop instance dataset curation for sticky-trap pest imagery using segmentation proposals and active learning." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.19398)]
 [2026.12]
  
-:boom:**VC-SAM2-UNet:** Ziqi Zhao, Zhenghao Jiang, Camilla Fazi, Netzahualcoyotl Hernandez-Cruz.<br />
+- **VC-SAM2-UNet:** Ziqi Zhao, Zhenghao Jiang, Camilla Fazi, Netzahualcoyotl Hernandez-Cruz.<br />
 "VC-SAM2-UNet: View-Conditioned SAM2-UNet for Multi-Label Fetal Cardiac Ultrasound Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.25894)]
 [2026.12]
 
-:boom:**CamoPoint:** Yanfeng Liu, Qiwei Ma, Quanlin Chen, Xichuan Zhang, Ke Yang, Puhong Duan, Xudong Kang.<br />
+- **CamoPoint:** Yanfeng Liu, Qiwei Ma, Quanlin Chen, Xichuan Zhang, Ke Yang, Puhong Duan, Xudong Kang.<br />
 "CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.18055)]
 [2026.12]
 
-:boom:**MSP:** Dengzhe Hou, Kazunori D Yamada.<br />
+- **MSP:** Dengzhe Hou, Kazunori D Yamada.<br />
 "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.20369)]
 [[code](https://github.com/dengzhe-hou/Model-Space-Programming)]
 [2026.12]
  
-:boom:**OHIF-AI:** Jaeyoung Cho, et al.<br />
+- **OHIF-AI:** Jaeyoung Cho, et al.<br />
 "Promptable interactive segmentation for 3D tumour delineation: a systematic benchmark and international multi-reader study." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.19190)]
 [[code](https://github.com/CCI-Bonn/OHIF-AI)]
 [2026.12]
 
-:boom:**STREAMST-WM:** Xingdong Li, Junyu Chen, Jiaxiang Zhou, Fangming Zhao, Xiaofei Yue, Ziming Zhao.<br />
+- **STREAMST-WM:** Xingdong Li, Junyu Chen, Jiaxiang Zhou, Fangming Zhao, Xiaofei Yue, Ziming Zhao.<br />
 "Fast World Models Without Losing Sight of Objects." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.20875)]
 [2026.12]
 
-:boom:**SITUATE+:** René Peinl, Vincent Tischler.<br />
+- **SITUATE+:** René Peinl, Vincent Tischler.<br />
 "One, Two, Too Many: Evaluating Spatial Object Counts in Recent Text-to-Image Diffusion Models." ICICT (2026).
 [[paper](https://arxiv.org/abs/2612.21854)]
 [2026.12]
  
-:boom:**CamTrace:** Oscar Breiner, Angela Dai, Ronald Clark.<br />
+- **CamTrace:** Oscar Breiner, Angela Dai, Ronald Clark.<br />
 "CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.22282)]
 [[code](https://oscarbreiner.github.io/camtrace/)]
 [2026.12]
  
-:boom:**CLASP:** Hughes Perreault, Guillaume Houle, Mohamed Gaha, Philippe Massicotte, Christian Buteau.<br />
+- **CLASP:** Hughes Perreault, Guillaume Houle, Mohamed Gaha, Philippe Massicotte, Christian Buteau.<br />
 "CLASP: Lightly Annotated Support Collages for Insulator Segmentation." AAAI Workshop (2027).
 [[paper](https://arxiv.org/abs/2612.22481)]
 [2026.12]
 
-:boom:Zhengcheng Shen, Florian Fleckner, Volodymyr Shcherbyna, Jiaming Wang, Jens Lambrecht, Linh Kästner.<br />
+- Zhengcheng Shen, Florian Fleckner, Volodymyr Shcherbyna, Jiaming Wang, Jens Lambrecht, Linh Kästner.<br />
 "A Few Minutes of Robot Motion Make Location Words Usable for a VLA." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.23524)]
 [2026.12]
  
-:boom:**UniBody:** Dara Varam, Taraneh Aminosharieh Najafi, David Atienza.<br />
+- **UniBody:** Dara Varam, Taraneh Aminosharieh Najafi, David Atienza.<br />
 "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.24195)]
 [[code](https://daravaram.github.io/UniBody)]
 [2026.12]
 
-:boom:**EmbroiderAnything:** Rafael Bischof, Liu Zhenyuan, Nicola Spirig, Dominik Stoll, Fábio Porfírio, Bernd Bickel.<br />
+- **EmbroiderAnything:** Rafael Bischof, Liu Zhenyuan, Nicola Spirig, Dominik Stoll, Fábio Porfírio, Bernd Bickel.<br />
 "EmbroiderAnything: Machine-Ready Embroidery Patterns from Images in the Wild." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.17744)]
 [[code](https://github.com/rbischof/EmbroiderAnything)]
 [2026.12]
  
-:boom:**LesionCompass:** Théo Danielou, Antoine Saporta, Pierre Manceron, Corentin Dancette.<br />
+- **LesionCompass:** Théo Danielou, Antoine Saporta, Pierre Manceron, Corentin Dancette.<br />
 "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.18862)]
 [[code](https://github.com/raidium-med/LesionCompass)]
 [2026.12]
 
-:boom: Aryo Zare, Emil Mededovic, Jan-Theile Suhren, Johannes Stegmaier, René H. Tolba, Lisa Ernst.<br />
+- Aryo Zare, Emil Mededovic, Jan-Theile Suhren, Johannes Stegmaier, René H. Tolba, Lisa Ernst.<br />
 "Parameter-Efficient Adaptation of SAM-3 for Renal Tubule Segmentation: Cross-Species Generalization and Instance-Level Comparison with nnU-Net." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.22134)]
 [2026.12]
  
-:boom:**ESTD:** Kexin Bao, Zhongqi Wang, Jie Zhang, Shiguang Shan, Xilin Chen.<br />
+- **ESTD:** Kexin Bao, Zhongqi Wang, Jie Zhang, Shiguang Shan, Xilin Chen.<br />
 "Enhanced Spatial and Temporal Disruption for Universal Adversarial Attack on SAM2." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.23786)]
 [2026.12]
 
-:boom:**ReSight:** Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi.<br />
+- **ReSight:** Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi.<br />
 "ReSight: Agentic Tracking for Referring Video Object Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.25148)]
 [2026.12]
