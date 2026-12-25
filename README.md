@@ -403,7 +403,7 @@ If you find our work useful in your research, please consider citing:
 [2026.12]
  
 :boom:**TRACE:** Zongyu Yang, Haitao Li, Li Yan, Yi Yang, Haozhu Kong, Haiyan Gu.<br />
-"TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection ." ArXiv (2026).
+"TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.36376)]
 [2026.12]
  
