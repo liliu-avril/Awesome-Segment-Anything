@@ -52,6 +52,7 @@ ____
 - [Paper List](#paper-list) 
   - [Seminal Papers](#seminal-papers)
   - [Follow-up Papers ](#follow-up-papers)
+    - [2027](#2027)
     - [2026](#2026)
     - [2025](#2025)
     - [2024](#2024)
@@ -379,6 +380,12 @@ If you find our work useful in your research, please consider citing:
 
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
+#### 2027
+:boom:Omar Abdelaziz, Mahmoud Soliman, Ahmed Elgazwy, Mohamed S. Shehata.<br />
+"When the Target Returns: Frozen SAM Trackers Need the Right Box More Than a Cleaner Memory." WACVW (2027).
+[[paper](https://openaccess.thecvf.com/content/WACV2027W/MAVU/html/Abdelaziz_When_the_Target_Returns_Frozen_SAM_Trackers_Need_the_Right_WACVW_2027_paper.html)]
+[2026.12]
+
 #### 2026
 :boom:Simon Ravé, Pejman Rasti, David Rousseau.<br />
 "Don't Judge a Box by Its IoU: Truncation Breaks Segment Anything." ArXiv (2026).
