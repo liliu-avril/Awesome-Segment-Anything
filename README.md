@@ -387,6 +387,11 @@ If you find our work useful in your research, please consider citing:
 [2026.12]
 
 #### 2026
+:boom:**EDT-Bench:** Jingyu Zhang, Dongdong Li, Yangliu Kuai, Yan Fan, Pengfei Zhu.<br />
+  "Embodied Drone Tracking in the Wild: Benchmark and Baseline." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.31889)]
+[2026.12]
+  
 :boom:Simon Ravé, Pejman Rasti, David Rousseau.<br />
 "Don't Judge a Box by Its IoU: Truncation Breaks Segment Anything." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.32521)]
