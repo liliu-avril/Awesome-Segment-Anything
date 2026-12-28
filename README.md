@@ -381,12 +381,41 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2027
+:boom:**SAM3-HFTR:** Boyang Hou, Yubin Gu, Wenting Luo, Yijuan Ye, Yuan Meng, Jiayi Ji, Xiaoshuai Sun.<br />
+"Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation ." AAAI (2027).
+[[paper](https://arxiv.org/abs/2612.33088)]
+[[code](https://github.com/hby123123/SAM3-HFTR)]
+[2026.12]
+
 :boom:Omar Abdelaziz, Mahmoud Soliman, Ahmed Elgazwy, Mohamed S. Shehata.<br />
 "When the Target Returns: Frozen SAM Trackers Need the Right Box More Than a Cleaner Memory." WACVW (2027).
 [[paper](https://openaccess.thecvf.com/content/WACV2027W/MAVU/html/Abdelaziz_When_the_Target_Returns_Frozen_SAM_Trackers_Need_the_Right_WACVW_2027_paper.html)]
 [2026.12]
 
+
 #### 2026
+:boom:**UAV-RVOS & AeroFuse.:** Kai Ye, Guangyue Meng, Jianghang Lin, Jiayi Ji, Pingyang Dai, Liujuan Cao.<br />
+"UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.31850)]
+[2026.12]
+
+:boom:**TARGET-VLA:** Zhiying Du, Junke Wang, Yaobo Liang, Zhihao Sun, Jiaqi Leng, Haidong Cao, Chengtang Yao, Bei Liu, Ziyi Ye, Jiaolong Yang, Zuxuan Wu.<br />
+"TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.32937)]
+[[code](https://zhiyingdu.github.io/target-vla-page/)]
+[2026.12]
+ 
+:boom:**PPAL:**  Mahra Alhosani, Mateusz Ochal.<br />
+"Reliability-Aware Foundation-Model Supervision for Label-Efficient Robotic Perception." NeurIPS Workshop(2026).
+[[paper](https://arxiv.org/abs/2612.32462)]
+[2026.12]
+ 
+:boom:**EmbedWarp:** Fatma Müge Tekin, Anwai Archit, Constantin Pape.<br />
+"EmbedWarp: Transform the Embedding, Not the Input." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.34268)]
+[[code](https://github.com/computational-cell-analytics/embedwarp)]
+[2026.12]
+
 :boom:Mehran Tarif, Fatemeh Moradi, Marcello Militello, Davide Quaglia.<br />
 "Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few labelled images: a controlled comparison on six datasets." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.37845)]
