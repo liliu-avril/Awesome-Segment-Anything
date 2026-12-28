@@ -387,6 +387,42 @@ If you find our work useful in your research, please consider citing:
 [2026.12]
 
 #### 2026
+:boom:Mehran Tarif, Fatemeh Moradi, Marcello Militello, Davide Quaglia.<br />
+"Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few labelled images: a controlled comparison on six datasets." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.37845)]
+[[code](https://github.com/mehran-tarif/sam3-finetune-or-fuse)]
+[[dataset](https://doi.org/10.5281/zenodo.25539662)]
+[2026.12]
+
+:boom:Zewen Zhuo, Alejandra Sierra, Jussi Tohka.<br />
+"Do Foundation Encoders Reduce Annotation Needed for Organelle Segmentation in Volume EM." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.37928)]
+[[code](https://github.com/ZE-WEN/foundation_encoders4EM)]
+[2026.12]
+ 
+:boom:**EQ-ICS:** Chaofan Ma, Jiale Cao, Jin Xie, Aiping Yang, Yanwei Pang.<br />
+"EQ-ICS: Efficient and High-Quality Training-Free In-Context Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.40684)]
+[[code](https://github.com/nano-fly/EQ-ICS)]
+[2026.12]
+ 
+:boom:**The Harness:** Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu, Weiyang Jin, Yuwei Niu, Ye Li, Jiechen Zhang, Yinpei Dai, Yunhao Luo, Wenhao Chai, Xuweiyi Chen, Ziwei Liu, Stella X. Yu.<br />
+"The Harness: One Agent Harness for Anything that Acts." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.39739)]
+[[code](https://github.com/EvolvingLMMs-Lab/the-harness)]
+[2026.12]
+
+:boom:**AHR-MBConv-UNet:** Hari Mohan Rai, Anwar Ghani, Aditya Pal.<br />
+"AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.40784)]
+[2026.12]
+ 
+:boom:**Mobius:** Xiao Song, Haonan Qin, Jiaxin Liu, Yang Bai, Weijia Li, Yuqi Fang, Caifeng Shan.<br />
+"Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems ." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.40858)]
+[[code](https://github.com/NJU-MedAI-Lab/Mobius)]
+[2026.12]
+
 :boom:**EDT-Bench:** Jingyu Zhang, Dongdong Li, Yangliu Kuai, Yan Fan, Pengfei Zhu.<br />
   "Embodied Drone Tracking in the Wild: Benchmark and Baseline." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.31889)]
