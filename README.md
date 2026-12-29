@@ -394,6 +394,11 @@ If you find our work useful in your research, please consider citing:
 
 
 #### 2026
+:boom:**SAM3C:** Matjaˇz Zupanˇciˇc Muc, Alan Lukeˇziˇc, Matej Kristan.<br />
+"SAM3C: Motion-Aware Memory Consolidation for Robust Visual Object Tracking and Segmentation." ArXiv (2026).
+[[paper](https://erk.fe.uni-lj.si/2026/papers/zupancic_muc%28sam3c__motion_aware%29.pdf)]
+[2026.12]
+
 :boom:**UAV-RVOS & AeroFuse.:** Kai Ye, Guangyue Meng, Jianghang Lin, Jiayi Ji, Pingyang Dai, Liujuan Cao.<br />
 "UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.31850)]
