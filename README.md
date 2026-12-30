@@ -381,6 +381,12 @@ If you find our work useful in your research, please consider citing:
 ### Follow-up Papers
 #### The latest papers within a week are marked with a :boom:
 #### 2027
+:boom:**LAM++:** Xinyu Wei, Shihao Wang, Zhiyuan Qi, Xuyang Liu, Lei Zhang.<br />
+"LAM++: Enhanced LocateAnything via High-Resolution Post-Training and Geometry-Aware Speculative Decoding." ICLR (2027).
+[[paper](https://arxiv.org/abs/2612.46036)]
+[[code](https://github.com/PolyU-VCLab/LAMpp)]
+[2026.12]
+
 :boom:**SAM3-HFTR:** Boyang Hou, Yubin Gu, Wenting Luo, Yijuan Ye, Yuan Meng, Jiayi Ji, Xiaoshuai Sun.<br />
 "Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation ." AAAI (2027).
 [[paper](https://arxiv.org/abs/2612.33088)]
