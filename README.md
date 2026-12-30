@@ -394,6 +394,23 @@ If you find our work useful in your research, please consider citing:
 
 
 #### 2026
+:boom:Thanadon Piboonthummasak.<br />
+"Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.46131)]
+[[code](https://github.com/Sporkboys/medsam-vessel-generalization)]
+[2026.12]
+ 
+:boom:**AEC:** Wen Guo, Fulong Cai, Wuzhou Quan, Mingqiang Wei.<br />
+"Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.46534)]
+[[code](XXXXXXXXXXXXXXXXXXXXXX)]
+[2026.12]
+
+:boom:**GrC-SAM2:** Qiyang Yu, Yu Fang, Fan Min, Xin Wang, Yan Chen, Xiaoqi Pang.<br />
+"GrC-SAM2: Granularity-Driven Sequential Three-Way Decisions for SAM Mask Refinement." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.46537)]
+[2026.12]
+
 :boom:**SAM3C:** Matjaˇz Zupanˇciˇc Muc, Alan Lukeˇziˇc, Matej Kristan.<br />
 "SAM3C: Motion-Aware Memory Consolidation for Robust Visual Object Tracking and Segmentation." ArXiv (2026).
 [[paper](https://erk.fe.uni-lj.si/2026/papers/zupancic_muc%28sam3c__motion_aware%29.pdf)]
