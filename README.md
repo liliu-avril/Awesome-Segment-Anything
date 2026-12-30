@@ -394,6 +394,65 @@ If you find our work useful in your research, please consider citing:
 
 
 #### 2026
+:boom: Jie Cao, Xiaoke Hao, Ke Lv, Weipeng Liu, Wenxue Zhang, Yuanquan Wang, Shoujun Zhou.<br />
+"Training-free, target-annotation-free, zero-shot whole-heart segmentation across MRI views, datasets and centres using one anatomical library." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.41793)]
+[2026.12]
+ 
+:boom:**Materialist:** Xin Yang, Yixin Zhu, Xin Huang, Jiawei Lu, Yifei Feng, Jinglin Liang, Chunchao Guo.<br />
+"Materialist: From Baked Appearance to Editable 3D Assets." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.41872)]
+[2026.12]
+
+:boom:** CountABC:** Kun Liu, Cheng Qian, Siqi Lin, Yunhao Qin, Qingru Zhang, Jun Sang.<br />
+"When Can Boxes Correct a Density Count? Asymmetric Correction for Open-World Object Counting." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.42807)]
+[2026.12]
+ 
+:boom:**FireForge:** Zain Aboobacker, Ruimin Feng, Wei-Ching Lo, Kelvin Chow, Bryan Clifford, Fang Liu.<br />
+"FireForge: a visual, node-based toolbox for deploying online MRI reconstruction and processing pipelines." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.43046)]
+[2026.12]
+
+:boom:**RightCall:** Zhipeng Chen, Yumeng Liu, Ge Gao, Ruixi Zhou, Keliang Chen, Ke Yu, Jun Liu, Yi-Zhe Song, Ke Li.<br />
+"RightCall: Routing Agentic Vision by Track Record, Not Tool Descriptions." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.43463)]
+[[code](https://github.com/FelixChan9527/RightCall)]
+[2026.12]
+ 
+:boom:**U3-RGBT:** Chunhui Zhang, Zhilong Zhang, Chengwei Li, Xiaoyang Lin, Jiajun Zhu, Dawei Lu, Yong Wang, Hongqi Fan.<br />
+"Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.44408)]
+[[code](https://github.com/983632847/Awesome-Multimodal-Object-Tracking)]
+[2026.12]
+ 
+:boom:**ActBridge Agent:** Honggang Jiang, Wen Tian, Zhihao Xu, Wenzhuo Xue, Hongru Hua, Yanjian Zou, Donghai Shi.<br />
+"ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.44558)]
+[[code](https://github.com/yaowu-ai/actbridge-robodojo-submission)]
+[2026.12]
+
+:boom:**WeTracker:** Yi Zhou, Shuai Sun.<br />
+"WeTracker: Online Contrastive Feature Adaptation and Probabilistic Association for Inner River Multi-Target Marine Radar Tracking." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.44608)]
+[2026.12]
+ 
+:boom:**PodeRUA:** Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, Sijia Liu.<br />
+"PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.45377)]
+[[code](https://github.com/OPTML-Group/PodeRUA)]
+[2026.12]
+ 
+:boom:**MVAA:** Jieyun Bai, et al.<br />
+"MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.45707)]
+[2026.12]
+
+:boom:**CRAFT:** Xin Chen, Qiucheng Yu, Jiao Xu, Dong Wang, Huchuan Lu, Kede Ma.<br />
+"CRAFT: Coding Agents for Visual Tracking Controller Design." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.41826)]
+[2026.12]
+
 :boom:**MedJev-U:** Zhiqin Zhu, Kaixiang Li, Guanqiu Qi, Yu Liu, Ling Huang, Ke Zou.<br />
 "MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.44859)]
