@@ -394,6 +394,21 @@ If you find our work useful in your research, please consider citing:
 
 
 #### 2026
+:boom:**MedJev-U:** Zhiqin Zhu, Kaixiang Li, Guanqiu Qi, Yu Liu, Ling Huang, Ke Zou.<br />
+"MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.44859)]
+[2026.12]
+ 
+:boom:Omm Swarup, Truptiranjan Rout.<br />
+"Priority-Aware Cooperative Semantic Communication for Resource-Constrained Edge Networks." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.45566)]
+[2026.12]
+
+:boom:**MonoEndoPos:** Dong-Geol Lee, Hae Yeon Park, Dong-Soo Kwon, Jee-Hwan Ryu, Hansoul Kim.<br />
+"MonoEndoPos: Monocular Metric Position Estimation for Tendon-Driven Endoscopic Robots Using Vision-Hysteresis Fusion." ArXiv (2026).
+[[paper](https://arxiv.org/abs/2612.46093)]
+[2026.12]
+
 :boom:Thanadon Piboonthummasak.<br />
 "Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.46131)]
