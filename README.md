@@ -400,6 +400,12 @@ If you find our work useful in your research, please consider citing:
 
 
 #### 2026
+:boom:**SAM-3DBP:** Cai Guo, Bishenghui Tao, Zexun Zhou, Yuxi Jin, Zhou Liu, Ruicheng Peng, Yinghui Zhu, and Hong-Ning Dai.<br />
+"SAM-3DBP: Parameter-Efficient SAM Adaptation for Tumor Segmentation with 3D Bidirectional Point Prompts." Computational and Structural Biotechnology Journal (2026).
+[[paper](https://spj.science.org/doi/10.34133/csbj.0356?referrer=https%3A%2F%2Fwww.bing.com%2F)]
+[[code](https://github.com/CaiGuoHS/SAM-3DBP.git)]
+[2026.12]
+
 :boom: Jie Cao, Xiaoke Hao, Ke Lv, Weipeng Liu, Wenxue Zhang, Yuanquan Wang, Shoujun Zhou.<br />
 "Training-free, target-annotation-free, zero-shot whole-heart segmentation across MRI views, datasets and centres using one anatomical library." ArXiv (2026).
 [[paper](https://arxiv.org/abs/2612.41793)]
